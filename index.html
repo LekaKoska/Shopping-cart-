@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Shopping cart</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+        <div id="message">
+            <p></p>
+        </div>
+		<div class="product">
+			<h1 id="name">Paprika</h1>
+			<label> Amount:
+            <input type="number" id="stock" value="135" readonly></input>
+			<p id="description">
+				paprika u pavlaci, crvena silja papirka vrhunskog kvaliteta
+			</p>
+            <p class="price">3$</p>
+			<input type="number" id="amount" />
+			<button type="button">Add</button>
+		</div>
+		<div class="product">
+			<h1 id="name">Jaja</h1>
+			<label> Amount:
+            <input type="number" id="stock" value="325" readonly></input>
+			<p id="description">Jaja domaca, L velicina</p>
+			<input type="number" id="amount" />
+            <p class="price">2$</p>
+			<button type="button">Add</button>
+		</div>
+		<div class="product">
+			<h1 id="name">Hleb</h1>
+            <label> Amount:
+            <input type="number" id="stock" value="25" readonly></input>
+            </label>
+			
+			<p id="description">hleb domaci, t 400, tip sava beli hleb</p>
+			<input type="number" id="amount" />
+            <p class="price">1$</p>
+			<button type="button">Add</button>
+		</div>
+		<div class="product">
+			<h1 id="name">Krastavac</h1>
+			<label> Amount:
+            <input type="number" id="stock" value="56" readonly></input>
+			<p id="description">svez krastavac, 70 % voda 30 % krastavac</p>
+			<input type="number" id="amount" />
+            <p class="price">4$</p>
+			<button type="button">Add</button>
+		</div>
+		<div class="product">
+			<h1 id="name">Paradajz</h1>
+			<label> Amount:
+            <input type="number" id="stock" value="37" readonly></input>
+			<p id="description">domaci nije BIO, crven kao jabuka</p>
+			<input type="number" id="amount" />
+            <p class="price">5$</p>
+			<button type="button">Add</button>
+		</div>
+
+		<div class="cart">
+			<h2>Korpa:</h2>
+			<p id="amountOfCart"></p>
+			<p id="totalAmount"></p>
+		</div>
+		<script src="script.js"></script>
+	</body>
+</html>
